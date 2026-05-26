@@ -3,10 +3,8 @@ name: Deploy GitHub Pages
 on:
   workflow_call:
     inputs:
-      node-version:
-        description: Node.js version
-        required: false
-        default: "20"
+      node:
+        required: true
         type: string
     outputs:
       page_url:
